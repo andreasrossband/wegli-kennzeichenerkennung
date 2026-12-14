@@ -1,0 +1,3 @@
+*.onnx
+build/
+.gradle/
